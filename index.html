@@ -653,7 +653,7 @@ const FILMS=[
   {v:"pf_box",ar:"بوكس العطور الفاخر AI",en:"Velvet Perfume Box"},
   {v:"nmg_raw",ar:"قبل المؤثرات (NMG Raw)",en:"Before AI VFX (Raw)",h:1}
 ];
-const VSRC=k=>location.hostname.endsWith('github.io')&&['nm_sc2','nm_ar1','nm_eanab','story_ch1','story_ch2'].includes(k)?`https://github.com/adamdoda2727-gif/adamdoda2727-gif.github.io/releases/download/media-v1/${k}.mp4`:`v/${k}.mp4`;
+const VSRC=k=>!['localhost','127.0.0.1',''].includes(location.hostname)&&['nm_sc2','nm_ar1','nm_eanab','story_ch1','story_ch2'].includes(k)?`https://github.com/adamdoda2727-gif/adamdoda2727-gif.github.io/releases/download/media-v1/${k}.mp4`:`v/${k}.mp4`;
 </script>
 <script src="scroll.js?v=15"></script>
 <script src="rail.js?v=15"></script>
